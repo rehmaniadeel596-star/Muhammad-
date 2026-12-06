@@ -1,0 +1,6 @@
+{
+  "name": "IQ Battle Zone",
+  "description": "Mobile-first Free Fire esports tournament and wallet web application",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
